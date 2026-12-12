@@ -1,0 +1,229 @@
+path,sha256,scope
+art-source-review/README.md,e6a1390b0c8386386eb613aefa66286abd4ebe425ff5bc7d40f5dd88cf46ef40,Original documentation: CC BY-SA 4.0 within rights held
+art-source-review/effects/fx-bounce.wav,47741c69cbb86a8bdaa2b5a0619b8ec71053ec20c81422c9e1615de55d2fd6f2,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-coin.wav,403d2d34bd0df53868d9463479ba4dba267e5a7459a5e7285988e3812f99fa65,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-door-open.wav,581b1426571801c1bbf15267de329396d35f8f692caaffbf852e1145f15bd0f1,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-explosion.wav,7b0510b9f8858e1f5cf2621a05ec82bb0f512e712920fecd17cbdd0e7923accf,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-game-over.wav,52ad6ab4d12b632d2df33f9c00d79fe53f245ebb73456f2a3440806470420e83,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-jump.wav,9c163da1861b12c7cfd5e02cb6f171d1bec0ac137bcc5e5593a00ad4514f93f3,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-land.wav,a4eed00f6bd425fb69bfe25d96c812f9551f5e1e5b7b14e37043a3016a24437e,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-lose-life.wav,1869f5afb538f873179a368b8ebe3e592c205a889d1d08ee9b03115db7358adf,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-power-up.wav,56fed963df2d9d15c970907aff3416025805c85bc0d484db1dcee39cbd0f110a,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-select.wav,1879e6fff59132fc73da29454af25ba2bb558d9cd4d9fc9dd34ddaba4a8d7014,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-shoot.wav,8d96faf9786539b0b1ddad5eec6e16c4545d68168021af38248aa3d0c165cc4c,CC BY 4.0 for original media within rights held
+art-source-review/effects/fx-victory.wav,231ee01fa869f11d69d11cb7fe73ac6629ce2861157a0e046020fbac4144c25c,CC BY 4.0 for original media within rights held
+art-source-review/generators/build-arcade.py,326753697b8d90a0d44aa2b8042c36e39d3a6736d0fcc8f40e48e498284316f1,AGPL-3.0-only for original code within rights held
+art-source-review/generators/build-cyfox.py,e371f0585a3a8a0336e178714508c87a83390f1ba8864880972e521c87708bd5,AGPL-3.0-only for original code within rights held
+art-source-review/generators/build-mouflon.py,82c2fcd09e3aa71f46b172dabf1d830e08a574e10b5142afc185929c4ca24a76,AGPL-3.0-only for original code within rights held
+art-source-review/generators/build-reference.py,51003e2ceac65eb74d9ac377bf1296acf72370cadebc97669d24788731c36899,AGPL-3.0-only for original code within rights held
+art-source-review/instrument-icons/acoustic-guitar.png,7add8bd067f10b31ee7cd6a3b85a146d8891ebc65144475154f540f391b65b0c,CC BY 4.0 for original media within rights held
+art-source-review/instrument-icons/drums.png,6d46c0d1de550ee386c374b2f43608ad12b154603c00ca0f21ba6ec8e319fd3d,CC BY 4.0 for original media within rights held
+art-source-review/instrument-icons/flute.png,b35a7dba9a65ded70201be7423b01f76b3f83ae228b3fad83bfdc016266ad765,CC BY 4.0 for original media within rights held
+art-source-review/instrument-icons/piano.png,6346e4269ff63ac5262807fb659f4f9d4ef24e71ae9f30736a47403dd55a41e1,CC BY 4.0 for original media within rights held
+art-source-review/instrument-icons/saxophone.png,e66651a899492f7b1b6d197ac8fc08f410cff3d4d044e1aa0d72c9db0334a366,CC BY 4.0 for original media within rights held
+art-source-review/instrument-icons/trumpet.png,e3718aadc6ec8f6fa39bb4a84fda01e754854440ea4ea7efa35a7a01b4e2d5a8,CC BY 4.0 for original media within rights held
+art-source-review/instrument-icons/violin.png,d7fdd147cfcb1c20257967bc63f52cef3e55d85f1c281a524e4123ef0db375a4,CC BY 4.0 for original media within rights held
+art-source-review/instrument-icons/xylophone.png,e85ef7b782477b958ea27d0d075f491fbe1d23f4be4485be3da620f851e4fab6,CC BY 4.0 for original media within rights held
+art-source-review/legacy-terrain/README.md,32f07b8185935bced582cf8aaad1c95c28eeba1de4d59e42694575618c8e8ea5,Original documentation: CC BY-SA 4.0 within rights held
+art-source-review/legacy-terrain/block-brick-tall.json,8265f58ddc0820b57f44a38b09afd94275479d6aecb468b48216884ca135fc2b,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/legacy-terrain/block-brick-tall.png,143f16889ac1a16ab55aac4dcdb82982e7de97414ac437fc79e7d78832108e76,CC BY 4.0 for original media within rights held
+art-source-review/legacy-terrain/block-concrete-tall.json,c8d482d9a236ad74bce9181cd5a6cbc36f91a78c13f703d6b0c56498e826fe22,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/legacy-terrain/block-concrete-tall.png,7ee2cea6c75116de81c5c874189210b5683bc723da15cdbbf9596ea1abb823ea,CC BY 4.0 for original media within rights held
+art-source-review/legacy-terrain/block-dirt-tall.json,30aeb38cab9aab8c3f32d72cc8769ec340b473a46e44b8ea2ef84396ff89b292,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/legacy-terrain/block-dirt-tall.png,54f72d4854742b89a00a4ee4933747597a9677e9283c91c5bae8dc7a7684eb95,CC BY 4.0 for original media within rights held
+art-source-review/legacy-terrain/block-grass-dirt-tall.json,f534a442b07f686a3347e2a5bf187d98d598ec11e3004e8f31ec3b4c94ef99f1,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/legacy-terrain/block-grass-dirt-tall.png,47c4cc1ec2a24978e7eb872213e9e10370ceaef1a7684d20b1ff13a7b9321107,CC BY 4.0 for original media within rights held
+art-source-review/legacy-terrain/block-sand-tall.json,4c2b592e1d90a2d2b946808e8c622e4bde6d8b2bc8a5dfd39057edcff635d973,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/legacy-terrain/block-sand-tall.png,11d4839d84255baad3a828d9f48ccb3c4a8791c8ff6c7ec21aa51a59f2ba70e1,CC BY 4.0 for original media within rights held
+art-source-review/legacy-terrain/block-stone-tall.json,1195aec3445d20926d01f8446f4000de537b77e757bf001d7a3aadc71a523406,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/legacy-terrain/block-stone-tall.png,7c135463ffff2731d4f3e11d03517c75f662f48c9a75929065ca68d2de18c552,CC BY 4.0 for original media within rights held
+art-source-review/music/music-beneath-the-obsidian-gate.mid,473da02373cbddbdd042caa8fb66d8443563c46d5e85299adb39b555c2f54fad,CC BY 4.0 for original media within rights held
+art-source-review/music/music-coin-op-sunrise.mid,f28062198f13ed9e3f287c88dd97058bc5f2396a461435932d1ec8095b4d8aba,CC BY 4.0 for original media within rights held
+art-source-review/music/music-level-one-sunrise.mid,bcbe1a8bb058116263eb7cfecda0eda98524e8a00be28c58712a043d3596f12d,CC BY 4.0 for original media within rights held
+art-source-review/music/music-run-for-the-gold.mid,2c99435f82ae083408b0b2d5ceb5ab67d8de390a438032bbf9d0645f0c3ac3d2,CC BY 4.0 for original media within rights held
+art-source-review/music/music-stage-complete.mid,8e5a2793391b71c604d7f60a701948ca7fd80342e2b0529cbf23f30f7d809765,CC BY 4.0 for original media within rights held
+art-source-review/notebook-textures/texture-01.svg,800da6d4095a4df297fee679de0df54d9e341a3d6a85aae15fd74801f46f980b,CC BY 4.0 for original media within rights held
+art-source-review/notebook-textures/texture-02.svg,83e0bb1cf5157c88dbf006cb6996592b0ec32b22a14e65c84b84c08536c56f98,CC BY 4.0 for original media within rights held
+art-source-review/notebook-textures/texture-03.svg,41220d862a91bebecf95304dbf510208c361ee0f91d852ac9ca1220240670a8c,CC BY 4.0 for original media within rights held
+art-source-review/notebook-textures/texture-04.svg,1e5ec437fe1e055afdb42f0138a8ee209651557b8d908399dbf6253b0587cdba,CC BY 4.0 for original media within rights held
+art-source-review/notebook-textures/texture-05.svg,99920998c4c175f94fb4d461ada4e7ac9e12cbe33de45e923811cf4e22c34dd3,CC BY 4.0 for original media within rights held
+art-source-review/notebook-textures/texture-06.svg,bf406c6868a506faba3f79515f8d696ca3a9ff25cc1c30f7ce9d53dd355b8518,CC BY 4.0 for original media within rights held
+art-source-review/notebook-textures/texture-07.svg,55857a05a6c51b4dbc98d38bc27cf20e687113eda3501c95ff6ae529fb386efd,CC BY 4.0 for original media within rights held
+art-source-review/notebook-textures/texture-08.svg,c9676f8c224f229c178c21424b874513dcb12f236b79e4a5a865562459d3eba4,CC BY 4.0 for original media within rights held
+art-source-review/platform-backgrounds/desert.png,4e1e2f4c9de0539c9f2b344620cecf1d0e158c9d6af32bb6a77b211f4f2035d2,CC BY 4.0 for original media within rights held
+art-source-review/platform-backgrounds/forest.png,c92d773fb381d059b1737454b02c4680b8819e9e3cd25b66eff15b4dac7a4a51,CC BY 4.0 for original media within rights held
+art-source-review/platform-backgrounds/lake.png,253d22bc271af49712c6fb0b5c1917773924a7ea2ecf1e23162285d3b537c571,CC BY 4.0 for original media within rights held
+art-source-review/platform-backgrounds/sea.png,4cff24821cfee966b8798f62e42fe017e3e69759dc4b91bee3b7db07d3d2fbd8,CC BY 4.0 for original media within rights held
+art-source-review/platform-backgrounds/sky.png,a9076d77723d0afc6efc8fdfc6d4283ce79a9db778978fe512d23c097c2b8c18,CC BY 4.0 for original media within rights held
+art-source-review/platform-backgrounds/space.png,00098bfa3ec81d801faf1b79e18b69453431054fdd29abc49205f8e3fb6ef2ae,CC BY 4.0 for original media within rights held
+art-source-review/premium-backgrounds/caves.png,1022bf7cb0ca3c347a66d93d7ca417c0ed82daa29059682c51fef6ef25f7aa7d,CC BY 4.0 for original media within rights held
+art-source-review/premium-backgrounds/city.png,62ce522c6efec84eac3eae511f99eeac13de0cdc7d3e639408794a6107db980a,CC BY 4.0 for original media within rights held
+art-source-review/premium-backgrounds/dungeon.png,bc2d97231f20b745ec73f8c7004095629f050a6ab41ed6ffae5285bab9a477a0,CC BY 4.0 for original media within rights held
+art-source-review/premium-backgrounds/egypt.png,c6fe08188b7a6e8169283088779602e2852f4dd1ab39313de531004e1c6618c5,CC BY 4.0 for original media within rights held
+art-source-review/premium-backgrounds/forest.png,bd5a6d7d29b615baff0c4fcf70dabd111ad6c3e8b89f1b0da7774e03e9046395,CC BY 4.0 for original media within rights held
+art-source-review/premium-backgrounds/greece.png,23d4730ec0f7e45adac6dd0078a4da126e01fb8a625fbf4d0909cd183276e5cd,CC BY 4.0 for original media within rights held
+art-source-review/premium-backgrounds/island.png,9ee63249a70c3da879e2bb1e1d4c12e641607145d1e8b07084deaa70692616f2,CC BY 4.0 for original media within rights held
+art-source-review/premium-backgrounds/mountains.png,f520edf78d5e6fe3d9db517e0457c109e3579d603ca1f24238d966d2e68952f0,CC BY 4.0 for original media within rights held
+art-source-review/premium-backgrounds/space.png,418ab11400725f98c7d3a91a1637e21607fc3ea4fd069ed8cce88ae035133fba,CC BY 4.0 for original media within rights held
+art-source-review/premium-backgrounds/underwater.png,703a324d2a43026192dcb176d1e9fd464d9941d579f6be3ef784406d11d03323,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/astronaut-00.png,6a8aebbd9685ca8cfcae90971302e94216ec791605235ae2e163c6ceece7b00a,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/astronaut-01.png,cfb8c64ea17210a79e3bb4acf5ba1d42ee918c349a3bbf297e18057e1d4b0de1,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/astronaut-02.png,7b3a74465e2fa29420eb3f6db8b9cba75ae09d7716f587a95b470eec3118974b,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/astronaut-03.png,84bba631c9f14ae3a0cb3f50dadecac73b9107e415fa08aa233db61fc1247c90,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/astronaut-04.png,8651e26413ae07ffe30e80fb2e0db0aed602052bd07eb7205608a2bb00609884,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/astronaut-05.png,d27c3e80cb136037a3f0f8ea97925f2fa040bfeef6203a0f05a62f4e1427e997,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/astronaut-06.png,df3fb10a75d99b1b5a72cfeab2c692d33bef6b82d3e31f9c67a337745fe6b067,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/astronaut-07.png,7ecdd36f9e37afba91fbd524fbd53c3f993654f1996e03930c0293fb82d46ea6,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/astronaut-08.png,3032dcec80bed9b48b004f37d80ad35882b63e93b59bd5113db09faed6f0d03b,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/astronaut-09.png,704f41a8d24db497d60a7058111f37a2e827e986c27c649dc3fb9f7be1740503,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/characters.json,1398abd9e94af6a3a9817c137efd3d7a95ac07f53d897f73537a0db4a85787db,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/premium-characters/knight-00.png,5efe8522a0f9f77643754af330106a54c33376e78a479d864d3a737fa12e497d,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/knight-01.png,9b089187d7c5947f16ba925451a654cbb49def3da559d917ba8bf27512fd577b,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/knight-02.png,08899a4d51c9113927739b792b900e813f16ba77ff4485c52ce8f418dbe1e8cf,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/knight-03.png,0b9e8a893a3755d8b5c153685f26a54910af94ff231fda58db6bf18798518291,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/knight-04.png,888f89875789da8ba7efd02519cbf478d628e5257e197e87cb6c59d410d29b40,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/knight-05.png,25766ac9cac3f44c937e582131e312cd53ce9bac13b377ae0bb6cc9426f85b8e,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/knight-06.png,df5e93db1e981050049c9a330e7dc6ca685e6d53910e2f209037a4bede946ff4,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/knight-07.png,4a0b62e27b6187aeb7576a6f843bc2220187596bc473d747cedb0017ad932465,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/knight-08.png,ca1c25d1db2d33811e3de93573b21892ee25abb8f40ed6747d10f02960d620b5,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/knight-09.png,bc7aaf9247466f2cd69925b6858713c7104b455a3074f793d95d802b4ad53a53,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/slime-00.png,5c1ed4c7ff1821970db69d8114e8085dcc78032b1ed96f54e58f84b2c91a5f10,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/slime-01.png,3a9c8ff1b52aca6669518f673ca33475f812f1eb8ed0651f142955ef8b886a80,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/slime-02.png,bd48988ab17f4f22ae8d81167edc6ff22c20835accfc52f17b5ba778587ddd85,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/slime-03.png,ff38c3ce6b2751580d0e5a2bf4799207f94de4c6d75bb8d6715e89f079f494fc,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/slime-04.png,b4cfa20a1c87289cd1d4b49f9a18d6e92a3de55c7eb71ce24861b94424fb13e9,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/slime-05.png,1a56dc15426804a51cf84c2ca51fa80daa09d0c66c59ed9cdad9e600d37a5fd1,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/slime-06.png,9dea1a600cf648366c33d99aa27b18c3128d3b0f63d2a8d0e71a92a07deee903,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/slime-07.png,041e1113e775fdac2c9dd8adce2ae2b6d71f8061b26c172cfd0b09f478f321e2,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/slime-08.png,f51b9c5b2e3a7e344815ac48b1e6e1b9b5f1507e22060920b801acd4f128dd68,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/slime-09.png,add298ab49a790f4dfeaa5e9ed1dfa02b99c550e21ab118a5dd1dec9d9a29f83,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/wizard-00.png,5f3e0795e6db205c1aea82fad60791260429dbd8e845ea74419e348fd0e18549,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/wizard-01.png,5ff605e43165b6daff4e68b4ae74d5f21edd315cb6f118439afa7b3a80cd33d0,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/wizard-02.png,74cfdbddbe0e8484a7d37fd52ccae7a993453d05886ee769544701f69866088e,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/wizard-03.png,f4659e30e569fa7ce4d1f1d2ed0f8ab5725f52fbdb0c331b279c0e68e25e7cc1,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/wizard-04.png,e5e16e1533d571eb7e91680ba7d180ae50b6e301748ae80ac7ec8c7397ac1e5a,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/wizard-05.png,b572be2589bc2c008182dbc779bd3145a89f998e9a04c3de400eb89375f0d531,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/wizard-06.png,33f1e7a86f1e46f1efa2c85c29eb9d8f5cb3480e770ecc32dfc704e1bfeb98c4,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/wizard-07.png,b45e760a248104a19e1f760f82399c43784d93c6934eb3246cff25951047cf22,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/wizard-08.png,adac3c7e6d86b9b4eb4378f9a7ee135ba1f03c67123d72739fe7eb4f596db607,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters/wizard-09.png,1ce1ac00668daf1521e91aa8c4286f8c9483b0d44867f587b9e792b52e1ba911,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/alien-00.png,7769c74e3366aef44014fbb81599948b607172d2581eb541bf3aa6ca5fa831a7,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/alien-01.png,8cabc3f4738979bc2996c63e8551d48bbccb2f634a092973bc415d7ed042532b,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/alien-02.png,7769c74e3366aef44014fbb81599948b607172d2581eb541bf3aa6ca5fa831a7,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/alien-03.png,2cfb0c7a8e4e6b54933d78bc05421e7566960f3302a7fa9666cea13627bba084,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/alien-04.png,7769c74e3366aef44014fbb81599948b607172d2581eb541bf3aa6ca5fa831a7,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/characters.json,3a81f98a5ba33ddb529b3505a59fe7906e7b69f2a6cd5dd689486d051112a11e,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/premium-characters-pack2/explorer-00.png,3f89d0899b7c850f0ce824118e8ca381258985936b85e7d153b2f4943bfa7d7e,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/explorer-01.png,ffe0de6006d86a309c1f9222bcd6032551879a08d41d781d87a6843a6d67b50d,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/explorer-02.png,3f89d0899b7c850f0ce824118e8ca381258985936b85e7d153b2f4943bfa7d7e,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/explorer-03.png,1a0c0d01c9607ebd268a43725df591a90c5397e3b566bece7e4edd8cb4a6ded1,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/explorer-04.png,3f89d0899b7c850f0ce824118e8ca381258985936b85e7d153b2f4943bfa7d7e,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/ninja-00.png,9f5b429804598f567d7fff54fc8fdf612a5aa2ae799a3678e9f92e0690f0fb19,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/ninja-01.png,2f379256769adbcd3ad652801ffcea7f745a7ba9f5f6e4bd24c309447e1b201e,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/ninja-02.png,9f5b429804598f567d7fff54fc8fdf612a5aa2ae799a3678e9f92e0690f0fb19,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/ninja-03.png,8b4673d53efd442ed76cf9c8bb38a614dc5a2853ca48be4354056737e37a85c1,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/ninja-04.png,9f5b429804598f567d7fff54fc8fdf612a5aa2ae799a3678e9f92e0690f0fb19,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/pirate-00.png,c62be1858e8156095b95d37c0b9adf526b9332ddf488326717c2380b317272c1,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/pirate-01.png,70e3b172ff7fe0ba42ce5f24bc6047d5afc8ed5a4182dca9a008d37642b0a4be,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/pirate-02.png,c62be1858e8156095b95d37c0b9adf526b9332ddf488326717c2380b317272c1,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/pirate-03.png,7612bcb6293b5d06adf39c3f531df795a4994e64a79dac1724f50b96f9cdea17,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack2/pirate-04.png,c62be1858e8156095b95d37c0b9adf526b9332ddf488326717c2380b317272c1,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/bee-00.png,b4c854ea2e822b7fd7ae7816ccf384735e34566c9d26b3418c2daf071e21241f,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/bee-01.png,5ec22af20a1621ba036fa9b29c7c247185cf7a2fed5819196c4d1b7e0526d51f,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/bee-02.png,b4c854ea2e822b7fd7ae7816ccf384735e34566c9d26b3418c2daf071e21241f,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/bee-03.png,888c23c19d3a2041246dd4f72db1f8b91069c877a4d86797bfd29d3f5d100c43,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/bee-04.png,b4c854ea2e822b7fd7ae7816ccf384735e34566c9d26b3418c2daf071e21241f,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/cat-00.png,72f3903c15a4106c5fd10e48bc0c919bfcaa265e04ba46c362e6a254e9c7e084,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/cat-01.png,dee8e11e91b9c8ab0f4eb2344af0a727e94b843a44c9bdd2e958a300a6e3d609,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/cat-02.png,72f3903c15a4106c5fd10e48bc0c919bfcaa265e04ba46c362e6a254e9c7e084,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/cat-03.png,51dd77af7bfba1140d5e7ab74a97818f6d22b7eae944785404397220ec59f570,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/cat-04.png,72f3903c15a4106c5fd10e48bc0c919bfcaa265e04ba46c362e6a254e9c7e084,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/characters.json,5b480ad369105573dca1139fe2405de908241c144ea0a5c529d0ca034b889d85,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/premium-characters-pack3/frog-00.png,7a43f818116f0c2953e45385d1f44891ab655f2312d02a01ce79942a69bcf9cb,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/frog-01.png,1d1058ef6e5e082e42dcc9c013e29cce5546f7525f8593cd83618720111e6d99,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/frog-02.png,7a43f818116f0c2953e45385d1f44891ab655f2312d02a01ce79942a69bcf9cb,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/frog-03.png,ae9f5915e69a6de8c2e8ba00a3271555ceae69e648f5dcab09f015de595f239b,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/frog-04.png,7a43f818116f0c2953e45385d1f44891ab655f2312d02a01ce79942a69bcf9cb,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/penguin-00.png,92b5e9404ebb094c80992a7e705dbcaa79354a847a5ccf66d8848fc1bffdbdfe,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/penguin-01.png,1ad031ce0619a8442ed4951decc5a81d1b6b24329621cb001b65e92e63f6f1c6,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/penguin-02.png,92b5e9404ebb094c80992a7e705dbcaa79354a847a5ccf66d8848fc1bffdbdfe,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/penguin-03.png,a0f519e45eec0b16e9533b95586c90c7944f2b2e5e1d37580a8c90bb6b269aa8,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack3/penguin-04.png,92b5e9404ebb094c80992a7e705dbcaa79354a847a5ccf66d8848fc1bffdbdfe,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/bat-00.png,147c9a19602f7250c421b998697f06136fe22c665442e912649fe77fbdfb2d28,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/bat-01.png,586fb2e82640b5b1bad79064b516f2ca42e894cc93d48705ba9be300a43eea3f,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/bat-02.png,147c9a19602f7250c421b998697f06136fe22c665442e912649fe77fbdfb2d28,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/bat-03.png,fbdce0cd7accc0ac007e78960a3f5c85557fe50d235ce6ede5d52bc2f08fe577,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/bat-04.png,147c9a19602f7250c421b998697f06136fe22c665442e912649fe77fbdfb2d28,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/characters.json,621df929e5767adc4667ba2c2d44e9a64f0960decf3a3f936c3cb9bb51043004,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/premium-characters-pack4/combat-robot-00.png,446ede54085350b38d5d6c61014e205724ec36742bb8f7f76bc93fe7d506d8ea,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/combat-robot-01.png,fc1cba9286fc9d6a104b6dc251b8ad6b752c73f7366acdab7ecf1e0223c26411,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/combat-robot-02.png,446ede54085350b38d5d6c61014e205724ec36742bb8f7f76bc93fe7d506d8ea,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/combat-robot-03.png,999773f14e83fee2cfef4c4aa5ba8b3abb3371dcc6cbfb4619e31a05f417cfe7,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/combat-robot-04.png,446ede54085350b38d5d6c61014e205724ec36742bb8f7f76bc93fe7d506d8ea,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/ghost-00.png,d3478ba571a1319cbaaf052c74d7d84406650f6cd3ee501a5d6c2761ebf23992,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/ghost-01.png,a67e73781eb0c6e469ad4554e5a286e3fe9a15554fe9713465fee13d6d5fe56e,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/ghost-02.png,d3478ba571a1319cbaaf052c74d7d84406650f6cd3ee501a5d6c2761ebf23992,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/ghost-03.png,0385ba3f0056d63dc37fd232a9ff2475c7045613ad200080188d33cbdc0c50dc,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/ghost-04.png,d3478ba571a1319cbaaf052c74d7d84406650f6cd3ee501a5d6c2761ebf23992,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/skeleton-00.png,05d661dd182ff94654bae46fbd75d519512e1b808fb86b0541e6180ec5e40959,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/skeleton-01.png,be47c04a0769d2db154bbce47240daf2bec2501983b44013df72a12795c557de,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/skeleton-02.png,05d661dd182ff94654bae46fbd75d519512e1b808fb86b0541e6180ec5e40959,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/skeleton-03.png,ed8e2d31e61d90a66868c13b5cb90e0e9a8b5023e26c4456539561bb164d7f4d,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/skeleton-04.png,05d661dd182ff94654bae46fbd75d519512e1b808fb86b0541e6180ec5e40959,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/spaceship-00.png,e86ab61a8162e5bde242f6ca4d7360329d69e022ab7b852a796bfc5fec80bac9,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/spaceship-01.png,9fc8380331ea79b52cfdd56451b7602530fb06b55f0d7be170268da6a8771da0,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/spaceship-02.png,e86ab61a8162e5bde242f6ca4d7360329d69e022ab7b852a796bfc5fec80bac9,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/spaceship-03.png,8e4035c719679df029b8b5133cdb173acb18f3f45a6279b18f8b63d4960794c2,CC BY 4.0 for original media within rights held
+art-source-review/premium-characters-pack4/spaceship-04.png,e86ab61a8162e5bde242f6ca4d7360329d69e022ab7b852a796bfc5fec80bac9,CC BY 4.0 for original media within rights held
+art-source-review/premium-props/finish-flag.png,e9513883348832226c060c31b80c56400174d0f3b21676aa3061f843301ff6cc,CC BY 4.0 for original media within rights held
+art-source-review/premium-props/golden-star.png,a07fef0cc9231173069c6efed4fb7bf36e1ca884b88e2126b4f737b659baae50,CC BY 4.0 for original media within rights held
+art-source-review/premium-props/locked-door.png,1b190467e9a23911ef0127745bf2c1252d9691ac134b9c8cfd4c81a71ebe3de1,CC BY 4.0 for original media within rights held
+art-source-review/premium-props/magic-portal.png,ac1fd44b78f5adbdeb619999566ba8fa660d996989990ee0298d47fdb4e0f2de,CC BY 4.0 for original media within rights held
+art-source-review/premium-props/props.json,1827a3b481bd2f609d8e2973cc48aa3b5eb79aa2afbb7e66c13da8111338748b,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/premium-props/spikes.png,7f8cc9dd96a24b959763d683f004b512cd8fefd709bd32394e31d56fc32a8890,CC BY 4.0 for original media within rights held
+art-source-review/premium-props/treasure-chest.png,5885ba2aaffb0f79843da6a6fb46aee28042474212cb1904292fdf306145f387,CC BY 4.0 for original media within rights held
+art-source-review/replacements/floppy-disk.asset.json,7a8587bab60257798e4ac4a7562f4c9430fa368a72a4298370e08a158ecdaa8d,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/replacements/floppy-disk.png,52bce96490011c8eaddbc0394619f38db4769bd2dd42aa8ea90fdbc9e490ebe2,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-arcade.png,dfa34d30b49a3d1381e28ea2c86141f395e74e25e767766c6724eb2210569645,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-bbc.png,1fa8e48e224493340b50885211d483c5e67829eeb1eb7286f220e98170266774,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-c64.png,7198a34aa31c25eb5f85c1cbb4325faf69d4b47be34816ae695f2b3082a47cff,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-cga.png,7198a34aa31c25eb5f85c1cbb4325faf69d4b47be34816ae695f2b3082a47cff,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-cpc.png,42506f6fbdbd886fef89c248d8c68f924e2b7535052883cefc018021cecaf621,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-cy320.png,7198a34aa31c25eb5f85c1cbb4325faf69d4b47be34816ae695f2b3082a47cff,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-cyclassic.png,f0df61f04555f753639713daf5866c188b11ea79a3fa7219abefe34d146a7441,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-cymobile.png,a48920e128c43829635e72b8c1f66b9ca360447443daa3c408dd8b4b8ce25608,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-cyportrait.png,a025cf336879635731a26f8a10b13941ed63cec7919054b06fe1c743145f1729,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-cysquare.png,436b8c28017032af92730a50ac1a91b71d69e7d77b39c650bee0ad8785911326,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-cyvga.png,1b318d8eacc7dc051301748f7aa9f56592f82f6adb2c17449df4c164a3549cc0,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-cywide.png,90373dc39d7a8316b2244b821754d60f539e1f7712b8e9ba3e62e8066c287d56,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-source.png,63b7e8dd452cdf95fdcf7a05b288f67e11c6471cec90fc7842f73274d7211db7,CC BY 4.0 for original media within rights held
+art-source-review/replacements/moon-spectrum.png,426cacab4289801af83a3a06c55b3b66e71b0f39d394e8ce29c57726b7056d92,CC BY 4.0 for original media within rights held
+art-source-review/sprites/CyBit/CyBit.sprite.json,9cf989f13fe9414d0734f4c9353c49b88a9b84204ff502d42147af7dc0c06843,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/sprites/CyBit.assetpack.json,6eff325f201db33482e6c2f5a8ed41d1f844e1c9cf28748565b11a5e206b54b5,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/sprites/CyFox/CyFox.sprite.json,d3730783185f189e427814bfc572520fd15cf5a6fe6120aef2e26af2fa1e6c8e,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/sprites/CyFox.assetpack.json,b85984d1acbb12647a72e2f6685ed4abc15663209efa0cc9ba2e6a6c6eb46420,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/sprites/Mouflon/Mouflon.sprite.json,754c193e69607e2a3e1ac5af6e2bdccfba67b1817b0dd3f0ffa0f2cd7104db99,"Editable asset data; applicable original library media terms, within rights held"
+art-source-review/sprites/Mouflon.assetpack.json,9770db457d392a022156756ce27a1800dc33319443d9edaa8995b2ba09a4fe1c,"Editable asset data; applicable original library media terms, within rights held"
+src/web-assets/assets/backgrounds/platform-bg-desert.4e1e2f4c9de0.png,4e1e2f4c9de0539c9f2b344620cecf1d0e158c9d6af32bb6a77b211f4f2035d2,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/platform-bg-forest.c92d773fb381.png,c92d773fb381d059b1737454b02c4680b8819e9e3cd25b66eff15b4dac7a4a51,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/platform-bg-lake.253d22bc271a.png,253d22bc271af49712c6fb0b5c1917773924a7ea2ecf1e23162285d3b537c571,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/platform-bg-sea.4cff24821cfe.png,4cff24821cfee966b8798f62e42fe017e3e69759dc4b91bee3b7db07d3d2fbd8,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/platform-bg-sky.a9076d77723d.png,a9076d77723d0afc6efc8fdfc6d4283ce79a9db778978fe512d23c097c2b8c18,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/platform-bg-space.00098bfa3ec8.png,00098bfa3ec81d801faf1b79e18b69453431054fdd29abc49205f8e3fb6ef2ae,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/premium-bg-caves.1022bf7cb0ca.png,1022bf7cb0ca3c347a66d93d7ca417c0ed82daa29059682c51fef6ef25f7aa7d,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/premium-bg-city.62ce522c6efe.png,62ce522c6efec84eac3eae511f99eeac13de0cdc7d3e639408794a6107db980a,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/premium-bg-dungeon.bc2d97231f20.png,bc2d97231f20b745ec73f8c7004095629f050a6ab41ed6ffae5285bab9a477a0,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/premium-bg-egypt.c6fe08188b7a.png,c6fe08188b7a6e8169283088779602e2852f4dd1ab39313de531004e1c6618c5,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/premium-bg-forest.bd5a6d7d29b6.png,bd5a6d7d29b615baff0c4fcf70dabd111ad6c3e8b89f1b0da7774e03e9046395,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/premium-bg-greece.23d4730ec0f7.png,23d4730ec0f7e45adac6dd0078a4da126e01fb8a625fbf4d0909cd183276e5cd,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/premium-bg-island.9ee63249a70c.png,9ee63249a70c3da879e2bb1e1d4c12e641607145d1e8b07084deaa70692616f2,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/premium-bg-mountains.f520edf78d5e.png,f520edf78d5e6fe3d9db517e0457c109e3579d603ca1f24238d966d2e68952f0,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/premium-bg-space.418ab1140072.png,418ab11400725f98c7d3a91a1637e21607fc3ea4fd069ed8cce88ae035133fba,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/premium-bg-underwater.703a324d2a43.png,703a324d2a43026192dcb176d1e9fd464d9941d579f6be3ef784406d11d03323,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/retro-bg-cavern.2bc6d82f0907.png,2bc6d82f0907d6437eed50f40aafadad315a308263ee50845cc47c01d083d1db,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/retro-bg-coast.7f7dd48ebb1a.png,7f7dd48ebb1a503e34e7edff59231a86ae63a8f11d1f1f2997dcef1d4915fe9a,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/retro-bg-meadow.8e5833c4f739.png,8e5833c4f739fadc7589967beac6801b901c756958381dfbbd2f8c928adf74ca,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/retro-bg-rooftops.f802d5e84748.png,f802d5e847480081f163d119f90f7c9243ea6db374fc09b5a5c690e1d56e701b,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/retro-bg-sunset.2fbda5130bbc.png,2fbda5130bbcbfe44dbd7a519df599c625522852aeaa6efa81a7bbedfdee65e5,CC BY 4.0 for original media within rights held
+src/web-assets/assets/backgrounds/retro-bg-woodland.84b2414573e4.png,84b2414573e40073b7c1337c5c4e59133ad8454d85cba0911f5c1e3b3bc50c21,CC BY 4.0 for original media within rights held
+tools/rebuild_tall_terrain.py,0e3194afc545054b341f3382846e328aa61440cd7677a4033a0d2c92445bd292,AGPL-3.0-only for original code within rights held

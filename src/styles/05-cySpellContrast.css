@@ -1,0 +1,6 @@
+
+body[data-theme] #pastelSpellSheet #spellsPanel .block-head{background:#7950bc!important;color:#fff!important}
+body[data-theme] #pastelSpellSheet #spellsPanel .block-action{background:var(--block-color,#2575b5)!important;color:#fff!important}
+body[data-theme] #pastelSpellSheet #spellsPanel .block-action[style*="#ad4556"],body[data-theme] #pastelSpellSheet #spellsPanel .block-action[style*="#347d86"]{background:#087e86!important}
+body[data-theme] #pastelSpellSheet #spellsPanel .block-action[style*="#946127"]{background:#946127!important}
+#pastelSpellSheet .spell-preview{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;width:100%}#pastelSpellSheet .spell-preview button{border:1px solid #dfd0ed;border-radius:10px;background:#fffafb;color:#49316e;padding:12px;text-align:left;font-weight:650;display:flex;align-items:center;gap:8px}#pastelSpellSheet .spell-preview button:disabled{opacity:.5}#pastelSpellSheet .spell-preview i{width:10px;height:10px;border-radius:50%;background:var(--preview-color);flex:none}

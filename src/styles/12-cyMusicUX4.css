@@ -1,0 +1,25 @@
+body #musicScore .ms4-icon{width:17px!important;height:17px!important;min-height:0!important;max-height:17px!important;flex:none;display:inline-block;vertical-align:middle;aspect-ratio:1!important;margin:0!important}
+body #musicScore button:has(>.ms4-icon){display:inline-flex!important;align-items:center;justify-content:center;gap:5px!important}
+body #musicScore .cyMusicTransport{gap:7px!important;flex-wrap:wrap!important}
+body #musicScore #ms4Clock{font:600 13px ui-monospace,monospace;font-variant-numeric:tabular-nums;min-width:55px;text-align:center;padding:3px 6px;border-radius:6px;background:#7950bc12}
+body #musicScore .ms4-mix{width:29px;min-width:29px;min-height:26px!important;padding:3px!important}
+body #musicScore .ms4-mix[aria-pressed=true]{background:#7950bc!important;color:white!important;border-color:#7950bc!important}
+body #musicScore .cy-rhythm-row button[aria-pressed=true]{background:var(--beat-color)!important;color:white!important}
+body #musicScore .cy-rhythm-row button.ms4-playing{outline:2px solid #d990ea!important;outline-offset:1px}
+body #musicScore .cy-rhythm-row .ms4-downbeat{border-left:2px solid #8e75a2!important}
+body #musicScore #msWave{touch-action:none;cursor:crosshair}
+body #musicScore .ms4-wavehint{font-size:12px;flex:none;opacity:.85}
+body #musicScore .ms4-trimbar{display:flex;align-items:center;gap:6px;flex:none}
+body #musicScore .cyTrimFooter{display:none!important}
+body #musicScore .cyTrimRange{display:none!important}
+body #musicScore .ms4-note,body #musicScore .ms4-rest{pointer-events:none}
+body #musicScore .ms4-note ellipse{stroke:currentColor!important}
+body #musicScore .ms-track svg[data-voice]{color:inherit;--ms4-ink:currentColor}
+body #musicScore .ms-track svg[data-voice]:focus-visible{outline:2px solid #9970c8;outline-offset:-2px}
+body.pastel-integrated #musicScore .ms-track .ms-row button.ms4-mix{height:28px!important;max-height:28px!important;min-height:28px!important;align-self:center!important;flex:none!important}
+body.pastel-integrated #musicScore .ms-track .ms-row button.ms4-mix svg.ms4-icon{display:block!important;width:17px!important;height:17px!important;min-height:0!important;max-height:17px!important;min-width:17px!important;max-width:17px!important;margin:0!important;aspect-ratio:1!important;flex:none!important}
+body.pastel-integrated #musicScore .ms-track .ms-row{align-items:center!important}
+body #musicScore .ms4-presets{display:flex;align-items:center;gap:8px;margin:6px 0 12px;flex-wrap:wrap;font-size:12px}
+body #musicScore .ms4-presets label{display:flex;align-items:center;gap:8px}
+body #musicScore.ms4-rhythm #msLength,body #musicScore.ms4-rhythm #msErase,body #musicScore.ms4-rhythm #msClear{display:none!important}
+body #musicScore.ms4-rhythm label:has(>#msLength){display:none!important}

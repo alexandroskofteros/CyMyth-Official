@@ -1,0 +1,38 @@
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop:not([hidden]){padding:6px 10px 8px!important;gap:6px!important;overflow:auto!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swtop{padding:2px 0!important;min-height:32px!important;gap:6px!important;flex-shrink:0!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swbody{grid-template-columns:104px minmax(0,1fr) 224px!important;gap:7px!important;min-height:210px!important;flex:1 1 0!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .ux5-rail{padding:7px!important;gap:6px!important;display:flex!important;flex-direction:column!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .ux5-toolgroup{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px!important;border-bottom:1px solid var(--sw-border);padding-bottom:6px!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop button.ux5-icon{height:40px!important;padding:4px!important;justify-content:center!important;gap:2px!important;flex-direction:column!important;white-space:nowrap!important;border-radius:8px!important;min-width:0!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .ux5-icon svg{width:19px!important;height:19px!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .cy-tool-label{font-size:9px!important;max-width:100%;overflow:hidden;text-overflow:ellipsis;line-height:1!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swcanvas{padding:4px!important;gap:3px!important;justify-content:center!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swpair{gap:8px!important;max-width:100%;max-height:100%}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swright{padding:8px!important;gap:7px!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swquick{gap:8px!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swright h2{margin:2px 0 5px!important;font-size:12px!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swpalette{gap:3px!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swpalette button{min-height:18px!important;height:22px!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swright details{padding:5px 0!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swfoot{min-height:0!important;padding:6px 8px!important;gap:4px!important;overflow:visible!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swfootcontrols{display:flex!important;align-items:center!important;gap:5px!important;min-height:28px!important;flex-wrap:wrap!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swfootcontrols button{padding:4px 7px!important;min-height:28px!important;line-height:1!important;font-size:11px!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swfootcontrols label{font-size:11px!important;white-space:nowrap}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swframes{gap:5px!important;min-height:0!important;padding:2px 0!important;overflow-x:auto!important;flex-wrap:nowrap!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swframe{width:48px!important;height:50px!important;min-width:48px!important;flex:0 0 48px!important;padding:3px!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swframe canvas{width:30px!important;height:30px!important;object-fit:contain;image-rendering:pixelated}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swframe small{font-size:10px!important;line-height:1!important}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swframe.drag-target{outline:2px dashed var(--cy-page-accent,#357953);outline-offset:-2px}
+#spriteWorkshop .sw4-btn{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;white-space:nowrap!important}
+#spriteWorkshop .sw4-btn svg{width:15px;height:15px;flex:none}
+#spriteWorkshop .sw4-btn[data-icon-only] .sw4-label{display:none}
+#spriteWorkshop .sw4-advanced{border-top:1px solid var(--sw-border);padding-top:5px}
+#spriteWorkshop #swPreviewFrame{min-width:0!important;font-size:11px!important}
+#spriteWorkshop #swTimelineTitle{font-size:12px!important}
+#spriteWorkshop .sw4-help{font-size:10px;color:var(--sw-muted);line-height:1.35;display:block}
+#spriteWorkshop .sw4-filegroup{display:flex;align-items:center;gap:5px;margin-left:auto;flex-wrap:wrap}
+#spriteWorkshop #swName{width:clamp(96px,15vw,210px)!important}
+#spriteWorkshop #swToPouch{order:10}
+@media(max-width:1100px){body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swbody{grid-template-columns:100px minmax(0,1fr) 200px!important}#spriteWorkshop .sw4-compact .sw4-label{display:none}#spriteWorkshop .sw4-filegroup{margin-left:0}}
+@media(max-width:750px){body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swbody{grid-template-columns:94px minmax(0,1fr)!important;min-height:500px!important;overflow:visible!important}body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop .swright{grid-column:1/-1!important;max-height:260px!important}}
+body.pastel-integrated.cy-persistent-page.cy-sprite-active #spriteWorkshop #swExport{background:var(--sw-surface)!important;color:var(--sw-ink)!important;border-color:var(--sw-border)!important}

@@ -1,0 +1,11 @@
+
+#spellsPanel .block-chip,#pastelSpellSheet .block-chip{clip-path:none!important;border-radius:9px!important;padding:9px 12px!important}
+#spellsPanel .block-head:before,#spellsPanel .block-action:before,#pastelSpellSheet .block-head:before,#pastelSpellSheet .block-action:before{content:none!important;display:none!important;clip-path:none!important}
+#spellsPanel .block-head,#pastelSpellSheet .block-head{background:#8054b0!important;color:white!important;border-radius:9px!important;clip-path:none!important;margin:0 0 8px!important;filter:none!important;box-shadow:0 2px 4px #38245b18!important}
+#spellsPanel .block-stack,#pastelSpellSheet .block-stack{position:relative;isolation:isolate;padding:0 20px 8px 0!important;gap:8px!important;min-width:0!important;max-width:100%;width:100%;align-items:flex-start!important}
+#spellsPanel .block-stack:before,#pastelSpellSheet .block-stack:before{content:'';position:absolute;left:12px;top:30px;bottom:15px;width:2px;background:#a98ac8;z-index:-1}
+#spellsPanel .block-action,#pastelSpellSheet .block-action{background:var(--soft-block,var(--block-color,#337db5))!important;color:white!important;border-radius:8px!important;clip-path:none!important;margin:0 0 0 26px!important;max-width:calc(100% - 26px)!important;width:fit-content!important;flex-wrap:wrap!important;box-shadow:0 2px 4px #38245b18!important}
+#spellsPanel .block-action:after,#pastelSpellSheet .block-action:after{content:''!important;display:block!important;position:absolute;left:-19px;top:50%;bottom:auto;width:8px;height:8px;border-radius:50%;background:#a98ac8!important;box-shadow:0 0 0 2px #fffaf7;transform:translateY(-50%);pointer-events:none}
+#spellsPanel .block-head,#pastelSpellSheet .block-head{max-width:100%!important;flex-wrap:wrap!important}
+#spellsPanel .block-slot,#pastelSpellSheet .block-slot{margin:0 0 0 26px!important;width:calc(100% - 26px)!important}
+#spellsPanel .block-action.selected-action,#pastelSpellSheet .block-action.selected-action{outline:2px solid #e8ab3c!important;outline-offset:2px}

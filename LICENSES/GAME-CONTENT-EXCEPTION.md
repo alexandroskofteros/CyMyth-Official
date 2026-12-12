@@ -1,0 +1,9 @@
+# CyMyth Game Content Exception
+
+Additional permission under section 7 of AGPL v3, granted by Alexandros Kofteros to the extent of copyright held in the covered CyMyth code.
+
+For the purposes of this additional permission, “Independent Game Content” means the independently authored game data, rules, scene arrangements, dialogue, original media and other creative contributions authored by users with CyMyth, excluding CyMyth engine source and modifications to it, and excluding third-party material except where the user has permission to include that material.
+
+To the extent that the conditions of the GNU Affero General Public License, version 3, would otherwise require licensing Independent Game Content under that licence solely because it is combined with the covered CyMyth code in a game exported using CyMyth's documented game export mechanism, the copyright holders granting this permission allow the resulting game to be conveyed with that Independent Game Content under terms of its author's choice. The Independent Game Content need not be licensed under AGPLv3 solely by reason of that combination.
+
+This permission does not change the licence of the covered CyMyth code or modifications to it. All applicable AGPLv3 conditions for that covered code continue to apply, including corresponding-source, notice and network-interaction requirements where applicable. Independent Game Content may not be used as a means to impose further restrictions on recipients' exercise of their AGPLv3 rights in the covered code. This permission does not grant rights to any third-party code or media, official CyMyth marks, or assets outside the authority of the granting copyright holders. Applicable asset licences and notices continue to apply. This permission does not restrict any rights recipients already have under AGPLv3 or applicable law.

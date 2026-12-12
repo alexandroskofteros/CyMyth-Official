@@ -1,0 +1,5 @@
+
+body[data-theme] #pastelSpellSheet #spellsPanel .spell-tab{display:flex!important;align-items:center;gap:8px!important;background:var(--cat,#7950bc)!important;color:white!important;border:2px solid transparent!important;box-shadow:none!important;border-radius:12px!important;font-weight:700!important;text-align:left!important}
+body[data-theme] #pastelSpellSheet #spellsPanel .spell-tab[aria-pressed=true]{border-color:white!important;outline:2px solid var(--cat);outline-offset:1px!important;box-shadow:none!important}
+body[data-theme] #pastelSpellSheet #spellsPanel .spell-tab:hover{filter:brightness(.93)}
+#pastelSpellSheet .cy-category-icon{width:19px;height:19px;flex:none;color:white}

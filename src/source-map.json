@@ -1,0 +1,1040 @@
+[
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 1,
+    "tag": "<style>",
+    "source": "src/styles/01-style.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 2,
+    "tag": "<style>",
+    "source": "src/styles/02-style.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 3,
+    "tag": "<style>",
+    "source": "src/styles/03-style.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 1,
+    "tag": "<script type=\"text/cyengine-source\">",
+    "source": "src/scripts/01-engine-core.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 4,
+    "tag": "<style id=\"cyInstructionCards\">",
+    "source": "src/styles/04-cyInstructionCards.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 5,
+    "tag": "<style id=\"cySpellContrast\">",
+    "source": "src/styles/05-cySpellContrast.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 6,
+    "tag": "<style id=\"cyFullCategoryColors\">",
+    "source": "src/styles/06-cyFullCategoryColors.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 2,
+    "tag": "<script id=\"cyProjectPersistence\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/02-cyProjectPersistence.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 3,
+    "tag": "<script id=\"cyPastelSpriteCreator\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/03-cyPastelSpriteCreator.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 4,
+    "tag": "<script id=\"cyViewportFix\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/04-cyViewportFix.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 5,
+    "tag": "<script id=\"cyMusicWorkflowFix\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/05-cyMusicWorkflowFix.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 6,
+    "tag": "<script id=\"cyMusicCompactLayout\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/06-cyMusicCompactLayout.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 7,
+    "tag": "<script id=\"cyUnifiedHeader\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/07-cyUnifiedHeader.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 8,
+    "tag": "<script id=\"cyMusicSeamlessTabs\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/08-cyMusicSeamlessTabs.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 7,
+    "tag": "<style id=\"cySpellsStudio\">",
+    "source": "src/styles/07-cySpellsStudio.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 9,
+    "tag": "<script id=\"cySpellsStudioUX\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/09-cySpellsStudioUX.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 10,
+    "tag": "<script id=\"cyUnifiedPreferences\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/10-cyUnifiedPreferences.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 11,
+    "tag": "<script id=\"cyFolderNavigation\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/11-cyFolderNavigation.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 12,
+    "tag": "<script id=\"cyGameTalkParser\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/12-cyGameTalkParser.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 13,
+    "tag": "<script id=\"cyGameTalkConversionCompiler\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/13-cyGameTalkConversionCompiler.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 14,
+    "tag": "<script id=\"cyGameTalkWorkspace\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/14-cyGameTalkWorkspace.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 15,
+    "tag": "<script id=\"cyPersistentTabs\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/15-cyPersistentTabs.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 16,
+    "tag": "<script id=\"cyTeachIntegration\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/16-cyTeachIntegration.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 17,
+    "tag": "<script type=\"text/cyengine-source\">",
+    "source": "src/scripts/17-script.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 8,
+    "tag": "<style id=\"cySpellsAccordion\">",
+    "source": "src/styles/08-cySpellsAccordion.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 18,
+    "tag": "<script id=\"cyGameLifecycle\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/18-cyGameLifecycle.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 19,
+    "tag": "<script id=\"cyEightGameGallery\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/19-cyEightGameGallery.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 20,
+    "tag": "<script id=\"cyBehaviours\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/20-cyBehaviours.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 21,
+    "tag": "<script id=\"cyLibraryThemeFixScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/21-cyLibraryThemeFixScript.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 22,
+    "tag": "<script id=\"cyGameTalkBenchmarks\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/22-cyGameTalkBenchmarks.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 23,
+    "tag": "<script id=\"cyTeachBenchmarks\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/23-cyTeachBenchmarks.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 9,
+    "tag": "<style id=\"cyWelcomeCSS\">",
+    "source": "src/styles/09-cyWelcomeCSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 10,
+    "tag": "<style id=\"cyLanguageCSS\">",
+    "source": "src/styles/10-cyLanguageCSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 24,
+    "tag": "<script id=\"cyWelcomeStartup\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/24-cyWelcomeStartup.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 25,
+    "tag": "<script id=\"cyMapUX\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/25-cyMapUX.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 26,
+    "tag": "<script id=\"cySceneStoryboard3\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/26-cySceneStoryboard3.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 11,
+    "tag": "<style id=\"cySpriteUX4CSS\">",
+    "source": "src/styles/11-cySpriteUX4CSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 27,
+    "tag": "<script id=\"cySpriteUX4JS\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/27-cySpriteUX4JS.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 12,
+    "tag": "<style id=\"cyMusicUX4\">",
+    "source": "src/styles/12-cyMusicUX4.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 28,
+    "tag": "<script id=\"cyMusicUX4Script\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/28-cyMusicUX4Script.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 13,
+    "tag": "<style id=\"cyStory4CSS\">",
+    "source": "src/styles/13-cyStory4CSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 14,
+    "tag": "<style id=\"cySpeechStyle\">",
+    "source": "src/styles/14-cySpeechStyle.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 29,
+    "tag": "<script id=\"cyStory4JS\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/29-cyStory4JS.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 15,
+    "tag": "<style id=\"cySpells5CSS\">",
+    "source": "src/styles/15-cySpells5CSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 30,
+    "tag": "<script id=\"cySpells5JS\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/30-cySpells5JS.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 31,
+    "tag": "<script id=\"cyCodeBridgeScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/31-cyCodeBridgeScript.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "style",
+    "order": 16,
+    "tag": "<style id=\"cyGameGalleryCSS\">",
+    "source": "src/styles/16-cyGameGalleryCSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 32,
+    "tag": "<script id=\"cyGameGalleryJS\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/32-cyGameGalleryJS.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 33,
+    "tag": "<script id=\"cyCheckGameScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/33-cyCheckGameScript.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 34,
+    "tag": "<script id=\"cyProjectProtectionUI\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/34-cyProjectProtectionUI.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 35,
+    "tag": "<script id=\"cyTouchPlayer\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/35-cyTouchPlayer.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 36,
+    "tag": "<script id=\"cyEditorAccessibility\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/36-cyEditorAccessibility.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 37,
+    "tag": "<script id=\"cyClassroomSettings\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/37-cyClassroomSettings.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 38,
+    "tag": "<script id=\"cyLearnByCreating\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/38-cyLearnByCreating.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 39,
+    "tag": "<script id=\"cyBlueprintLandscapeScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/39-cyBlueprintLandscapeScript.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 40,
+    "tag": "<script id=\"cyHelpCentreScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/40-cyHelpCentreScript.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 41,
+    "tag": "<script id=\"cyStarterScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/41-cyStarterScript.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 42,
+    "tag": "<script id=\"cyClassroomFinish\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/42-cyClassroomFinish.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 43,
+    "tag": "<script id=\"cyMaterialInspector\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/43-cyMaterialInspector.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 44,
+    "tag": "<script id=\"cyFullScreenPlay\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/44-cyFullScreenPlay.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 45,
+    "tag": "<script id=\"cyGamepadProgramming\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/45-cyGamepadProgramming.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "tag": "<script id=\"cySoundEffectsReview\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/48-cySoundEffectsReview.js",
+    "delivery": "inline",
+    "order": 46
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "tag": "<script id=\"cyMagicLinksReview\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/49-cyMagicLinksReview.js",
+    "delivery": "inline",
+    "order": 47
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "order": 48,
+    "tag": "<script id=\"cySourceBootstrap\">",
+    "source": "src/scripts/46-cySourceBootstrap.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 1,
+    "tag": "<style>",
+    "source": "src/styles/01-style.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 2,
+    "tag": "<style>",
+    "source": "src/styles/02-style.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 3,
+    "tag": "<style>",
+    "source": "src/styles/03-style.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 1,
+    "tag": "<script type=\"text/cyengine-source\">",
+    "source": "src/scripts/01-engine-core-web.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 4,
+    "tag": "<style id=\"cyInstructionCards\">",
+    "source": "src/styles/04-cyInstructionCards.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 5,
+    "tag": "<style id=\"cySpellContrast\">",
+    "source": "src/styles/05-cySpellContrast.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 6,
+    "tag": "<style id=\"cyFullCategoryColors\">",
+    "source": "src/styles/06-cyFullCategoryColors.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 2,
+    "tag": "<script id=\"cyProjectPersistence\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/02-cyProjectPersistence-web.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 3,
+    "tag": "<script id=\"cyPastelSpriteCreator\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/03-cyPastelSpriteCreator.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 4,
+    "tag": "<script id=\"cyViewportFix\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/04-cyViewportFix.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 5,
+    "tag": "<script id=\"cyMusicWorkflowFix\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/05-cyMusicWorkflowFix.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 6,
+    "tag": "<script id=\"cyMusicCompactLayout\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/06-cyMusicCompactLayout.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 7,
+    "tag": "<script id=\"cyUnifiedHeader\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/07-cyUnifiedHeader.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 8,
+    "tag": "<script id=\"cyMusicSeamlessTabs\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/08-cyMusicSeamlessTabs.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 7,
+    "tag": "<style id=\"cySpellsStudio\">",
+    "source": "src/styles/07-cySpellsStudio.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 9,
+    "tag": "<script id=\"cySpellsStudioUX\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/09-cySpellsStudioUX.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 10,
+    "tag": "<script id=\"cyUnifiedPreferences\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/10-cyUnifiedPreferences.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 11,
+    "tag": "<script id=\"cyFolderNavigation\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/11-cyFolderNavigation.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 12,
+    "tag": "<script id=\"cyGameTalkParser\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/12-cyGameTalkParser.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 13,
+    "tag": "<script id=\"cyGameTalkConversionCompiler\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/13-cyGameTalkConversionCompiler.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 14,
+    "tag": "<script id=\"cyGameTalkWorkspace\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/14-cyGameTalkWorkspace.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 15,
+    "tag": "<script id=\"cyPersistentTabs\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/15-cyPersistentTabs.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 16,
+    "tag": "<script id=\"cyTeachIntegration\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/16-cyTeachIntegration.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 17,
+    "tag": "<script type=\"text/cyengine-source\">",
+    "source": "src/scripts/17-script.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 8,
+    "tag": "<style id=\"cySpellsAccordion\">",
+    "source": "src/styles/08-cySpellsAccordion.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 18,
+    "tag": "<script id=\"cyGameLifecycle\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/18-cyGameLifecycle.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 19,
+    "tag": "<script id=\"cyEightGameGallery\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/19-cyEightGameGallery.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 20,
+    "tag": "<script id=\"cyBehaviours\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/20-cyBehaviours.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 21,
+    "tag": "<script id=\"cyLibraryThemeFixScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/21-cyLibraryThemeFixScript.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 22,
+    "tag": "<script id=\"cyGameTalkBenchmarks\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/22-cyGameTalkBenchmarks.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 23,
+    "tag": "<script id=\"cyTeachBenchmarks\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/23-cyTeachBenchmarks.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 9,
+    "tag": "<style id=\"cyWelcomeCSS\">",
+    "source": "src/styles/09-cyWelcomeCSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 10,
+    "tag": "<style id=\"cyLanguageCSS\">",
+    "source": "src/styles/10-cyLanguageCSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 24,
+    "tag": "<script id=\"cyWelcomeStartup\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/24-cyWelcomeStartup.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 25,
+    "tag": "<script id=\"cyMapUX\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/25-cyMapUX.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 26,
+    "tag": "<script id=\"cySceneStoryboard3\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/26-cySceneStoryboard3.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 11,
+    "tag": "<style id=\"cySpriteUX4CSS\">",
+    "source": "src/styles/11-cySpriteUX4CSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 27,
+    "tag": "<script id=\"cySpriteUX4JS\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/27-cySpriteUX4JS.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 12,
+    "tag": "<style id=\"cyMusicUX4\">",
+    "source": "src/styles/12-cyMusicUX4.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 28,
+    "tag": "<script id=\"cyMusicUX4Script\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/28-cyMusicUX4Script.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 13,
+    "tag": "<style id=\"cyStory4CSS\">",
+    "source": "src/styles/13-cyStory4CSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 14,
+    "tag": "<style id=\"cySpeechStyle\">",
+    "source": "src/styles/14-cySpeechStyle.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 29,
+    "tag": "<script id=\"cyStory4JS\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/29-cyStory4JS.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 15,
+    "tag": "<style id=\"cySpells5CSS\">",
+    "source": "src/styles/15-cySpells5CSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 30,
+    "tag": "<script id=\"cySpells5JS\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/30-cySpells5JS.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 31,
+    "tag": "<script id=\"cyCodeBridgeScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/31-cyCodeBridgeScript.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "style",
+    "order": 16,
+    "tag": "<style id=\"cyGameGalleryCSS\">",
+    "source": "src/styles/16-cyGameGalleryCSS.css",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 32,
+    "tag": "<script id=\"cyGameGalleryJS\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/32-cyGameGalleryJS.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 33,
+    "tag": "<script id=\"cyCheckGameScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/33-cyCheckGameScript.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 34,
+    "tag": "<script id=\"cyProjectProtectionUI\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/34-cyProjectProtectionUI.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 35,
+    "tag": "<script id=\"cyTouchPlayer\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/35-cyTouchPlayer.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 36,
+    "tag": "<script id=\"cyEditorAccessibility\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/36-cyEditorAccessibility.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 37,
+    "tag": "<script id=\"cyClassroomSettings\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/37-cyClassroomSettings.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 38,
+    "tag": "<script id=\"cyLearnByCreating\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/38-cyLearnByCreating.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 39,
+    "tag": "<script id=\"cyBlueprintLandscapeScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/39-cyBlueprintLandscapeScript.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 40,
+    "tag": "<script id=\"cyHelpCentreScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/40-cyHelpCentreScript.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 41,
+    "tag": "<script id=\"cyStarterScript\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/41-cyStarterScript.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 42,
+    "tag": "<script id=\"cyClassroomFinish\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/42-cyClassroomFinish.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 43,
+    "tag": "<script id=\"cyMaterialInspector\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/43-cyMaterialInspector.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 44,
+    "tag": "<script id=\"cyFullScreenPlay\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/44-cyFullScreenPlay.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 45,
+    "tag": "<script id=\"cyGamepadProgramming\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/45-cyGamepadProgramming.js",
+    "delivery": "external engine"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "tag": "<script id=\"cySoundEffectsReview\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/48-cySoundEffectsReview.js",
+    "delivery": "external engine",
+    "order": 46
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "tag": "<script id=\"cyMagicLinksReview\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/49-cyMagicLinksReview.js",
+    "delivery": "external engine",
+    "order": 47
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "order": 48,
+    "tag": "<script id=\"cySourceBootstrap\">",
+    "source": "src/scripts/47-cySourceBootstrap.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "standalone",
+    "kind": "script",
+    "tag": "<script id=\"cySlopeReview\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/50-cySlopeReview.js",
+    "delivery": "inline"
+  },
+  {
+    "edition": "web",
+    "kind": "script",
+    "tag": "<script id=\"cySlopeReview\" type=\"text/cyengine-source\">",
+    "source": "src/scripts/50-cySlopeReview.js",
+    "delivery": "web-loader"
+  }
+]

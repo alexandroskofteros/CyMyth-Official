@@ -1,0 +1,7 @@
+
+#storyPreview.cy-story-speech,#storyPlayScreen.cy-story-speech{display:flex!important;flex-direction:column!important;gap:8px!important;justify-content:center!important;align-items:center!important}
+#storyPreview.cy-story-speech>strong,#storyPlayScreen.cy-story-speech>strong{order:0}
+#storyPreview.cy-story-speech>#storyPreviewText,#storyPlayScreen.cy-story-speech>#storyPlayText{position:relative!important;order:1;background:#fffef9!important;color:#263448!important;border:1px solid #344357!important;border-radius:12px!important;padding:8px 12px!important;max-width:90%!important;min-height:0!important;overflow-wrap:anywhere!important;text-shadow:none!important;box-shadow:0 2px 6px #0002}
+#storyPreview.cy-story-speech>#storyPreviewText:after,#storyPlayScreen.cy-story-speech>#storyPlayText:after{content:'';position:absolute;left:calc(50% - 6px);bottom:-7px;width:12px;height:12px;background:#fffef9;border-right:1px solid #344357;border-bottom:1px solid #344357;transform:rotate(45deg)}
+#storyPreview.cy-story-speech>canvas,#storyPlayScreen.cy-story-speech>canvas{order:2;margin-top:3px!important}
+.cy-story-speech>.cy-story-objective{order:3}.cy-speech-writer{display:flex!important;flex-wrap:wrap;gap:6px;align-items:center}.cy-speech-writer select{min-width:0;flex:1 1 120px}.cy-speech-writer button{white-space:normal!important}

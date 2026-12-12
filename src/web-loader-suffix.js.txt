@@ -1,0 +1,1 @@
+;const tags=document.querySelectorAll('script[type="text/cyengine-source"]');if(tags.length!==blocks.length)throw Error("Incomplete CyMyth engine");tags.forEach((tag,i)=>tag.textContent=blocks[i]);document.getElementById("cyWebLoading")?.remove();document.currentScript.remove();})();

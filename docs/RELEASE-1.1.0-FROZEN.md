@@ -1,0 +1,3 @@
+# CyMyth 1.1.0 — frozen release candidate
+
+The approved standalone master includes resizable terrain and ladders, materials and friction, sound effects, Magic Links, inclined platforms (-45 to +45 degrees), basic top-surface collision, slope sliding and a branded logo loader. Full rigid-body physics and rolling objects are deferred. The creator confirmed successful website deployment. Full gameplay and exported-game regression on this final build remains outstanding. The English handbook and educational rationale are available through the website as review editions. DOI reserved, not yet published. Owner provenance confirmation received on 12 December 2026; final release authorisation and remaining asset-specific checks are outstanding.

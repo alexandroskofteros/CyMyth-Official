@@ -1,0 +1,1 @@
+if(!window.__cyPlayerData){cyInstallLifecycle();cyInstallScreenDesigner();}
