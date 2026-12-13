@@ -1,5 +1,6 @@
+
 cff-version: 1.2.0
-message: "If you use CyMyth, cite its published version."
+message: "If you use CyMyth in your research or educational work, please cite it using the following information."
 title: "CyMyth: An Open-Source Educational Game Creation Environment"
 type: software
 authors:
@@ -8,4 +9,42 @@ authors:
     affiliation: Cyprus Computer Museum
 version: "1.1.0"
 doi: "10.5281/zenodo.25116226"
-url: "https://cymyth.org"
+license: AGPL-3.0-only
+repository-code: "https://github.com/alexandroskofteros/CyMyth-Official"
+url: "https://cymyth.org/"
+abstract: >
+  CyMyth is a free, open-source, multilingual educational
+  game-creation environment designed for children, educators
+  and beginning game creators. It combines programming,
+  game design, digital art, animation, music and storytelling.
+  CyMyth is human-conceived, human-directed and AI-assisted.
+  It is published under the Cyprus Computer Museum and
+  funded and hosted by Heron Digital Education & Mathisis.
+keywords:
+  - CyMyth
+  - Educational game engines
+  - Game design
+  - Constructionism
+  - Computational thinking
+  - Creative computing
+  - Visual programming
+  - Educational technology
+  - Open-source software
+  - AI-assisted software development
+references:
+  - type: book
+    title: "Game Design in Simple Words: The Official CyMyth Handbook"
+    authors:
+      - family-names: Kofteros
+        given-names: Alexandros
+    year: 2026
+    publisher:
+      name: Cyprus Computer Museum
+    doi: "10.5281/zenodo.25143571"
+  - type: report
+    title: "CyMyth: Educational Rationale and Software Description"
+    authors:
+      - family-names: Kofteros
+        given-names: Alexandros
+    year: 2026
+    doi: "10.5281/zenodo.25144372"
